@@ -1,7 +1,7 @@
 #define _CRT_SECURE_NO_WARNINGS 1
 #include <stdio.h>
 
-//枚举类型
+//枚举类型 
 enum Sex
 {//大括号里的是这个枚举类型的可能取值 被称为枚举常量 注意--是常量
 	MALE,
