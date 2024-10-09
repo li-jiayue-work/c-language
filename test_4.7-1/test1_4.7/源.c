@@ -11,4 +11,4 @@ int main()
 		printf("ÇàÄê");
 
 	return 0;
-}
+}   
