@@ -2,7 +2,7 @@
 #include<stdio.h>
 int main()
 {
-	int age = 0;
+	int age = 0; 
 	scanf("%d", &age);
 	//输入一个年龄，如果年龄在18岁-36岁之间，输出青年
 	//if (18<=age<=36)相当于if (（18<=age）<=36)
