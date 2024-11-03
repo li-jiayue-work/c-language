@@ -1,5 +1,5 @@
 #define _CRT_SECURE_NO_WARNINGS 1
-#include <stdio.h>
+#include <stdio.h> 
 
 //指针关系运算--遍历数组
 int main()
